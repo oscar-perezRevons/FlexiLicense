@@ -1,0 +1,12 @@
+body {
+  background: radial-gradient(ellipse at top left, #232323 80%, #111 100%);
+  min-height: 100vh;
+}
+::-webkit-scrollbar {
+  width: 10px;
+  background: #111;
+}
+::-webkit-scrollbar-thumb {
+  background: #FFC300;
+  border-radius: 10px;
+}
